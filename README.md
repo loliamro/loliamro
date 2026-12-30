@@ -1,9 +1,11 @@
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-desktop-dark.svg">
   <img alt="Amr Jallad. Computer Engineering and Artificial Intelligence. Intelligent hardware and signal processing, with a research focus on biomedical and cancer applications." src="assets/hero/hero-desktop-light.svg" width="100%">
 </picture>
+</p>
 
 [LinkedIn](https://www.linkedin.com/in/amrjallad/) &nbsp;·&nbsp; [Research](#research) &nbsp;·&nbsp; [Projects](#selected-projects) &nbsp;·&nbsp; [Leadership](#leadership) &nbsp;·&nbsp; [All repositories](https://github.com/loliamro?tab=repositories)
 
@@ -15,7 +17,7 @@ I'm a senior Computer Engineering student at Abu Dhabi University, concentrating
 
 ## Research
 
-### [GuardBand AI: A Wearable Edge-Computing System for Real-Time Fall Detection and Behavioral Anomaly Monitoring in Elderly Patients](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients)
+### GuardBand AI: A Wearable Edge-Computing System for Real-Time Fall Detection and Behavioral Anomaly Monitoring in Elderly Patients
 
 A wrist-worn device that detects falls and unusual behavior on the microcontroller, with no cloud connection. It learns each wearer's normal motion during a 60-second calibration.
 
@@ -23,7 +25,7 @@ A wrist-worn device that detects falls and unusual behavior on the microcontroll
 **Built with** &nbsp; ESP32, MPU6050, C++, Python<br>
 **Available on** &nbsp; [ResearchGate](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients) &nbsp;·&nbsp; [Implementation](https://github.com/loliamro/guardband-ai-fall-detection)
 
-### [AI-Powered Neuroadaptive Interfaces Using Wearable EEG-Based Brain-Computer Interfaces for Structural UI Adaptation](https://www.researchgate.net/publication/407325981_AI-Powered_Neuroadaptive_Interfaces_Using_Wearable_EEG-Based_Brain-Computer_Interfaces_for_Structural_UI_Adaptation)
+### AI-Powered Neuroadaptive Interfaces Using Wearable EEG-Based Brain-Computer Interfaces for Structural UI Adaptation
 
 How wearable EEG and AI can adapt the structure of a user interface to the user's brain signals.
 
@@ -33,14 +35,16 @@ How wearable EEG and AI can adapt the structure of a user interface to the user'
 
 ## Selected projects
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/robot-mobile-dark.webp">
   <source media="(max-width: 600px)" srcset="assets/projects/robot-mobile-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/robot-desktop-dark.webp">
   <img alt="Smart Vacuum Robot seen from the front and with its cover off, beside its route: two laps of a 2 m by 1 m arena with eight 90 degree turns." src="assets/projects/robot-desktop-light.webp" width="100%">
 </picture>
+</p>
 
-### [Smart Vacuum Robot](https://github.com/loliamro/Smart-Vacuum-Robot)
+### Smart Vacuum Robot
 
 An autonomous Raspberry Pi 4 robot that cleans the perimeter of an arena and doubles as a security camera. A gyroscope stops each turn inside an 84.8–88° window, which cured the overshoot of a single target angle. An ultrasonic sensor stops it 25 cm from walls, and a web dashboard streams live video with motion detection and Telegram alerts.
 
@@ -50,14 +54,16 @@ Raspberry Pi, Python, OpenCV, lgpio &nbsp;·&nbsp; [Repository](https://github.c
 
 <br>
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/ecg-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/projects/ecg-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/ecg-desktop-dark.svg">
   <img alt="Four seconds of a real ECG in three stages: recorded, cleaned, and filtered to the QRS band with every heartbeat marked." src="assets/projects/ecg-desktop-light.svg" width="100%">
 </picture>
+</p>
 
-### [ECG IIR Filter Design](https://github.com/loliamro/ECG-IIR-Filter-Design)
+### ECG IIR Filter Design
 
 Two filter chains for a recorded ECG. The first removes baseline drift and cuts noise above 50 Hz by 43 dB while keeping the P, QRS and T waves. The second isolates the 5–26 Hz QRS band for beat detection.
 
@@ -67,14 +73,16 @@ MATLAB, Chebyshev II and Butterworth IIR &nbsp;·&nbsp; [Repository](https://git
 
 <br>
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/guardband-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/projects/guardband-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/guardband-desktop-dark.svg">
   <img alt="Thirty seconds of acceleration recorded by the GuardBand wrist prototype, crossing the 1.8 g impact threshold once." src="assets/projects/guardband-desktop-light.svg" width="100%">
 </picture>
+</p>
 
-### [GuardBand: AI Fall Detection](https://github.com/loliamro/guardband-ai-fall-detection)
+### GuardBand: AI Fall Detection
 
 The hardware behind the paper above. A six-state machine follows the sequence of a fall, from free fall to impact to stillness, while a personal statistical baseline flags tremor, slow collapse and long inactivity. Sensors are read at 100 Hz and streamed over Wi-Fi to a Python dashboard. The parts cost under $15.
 
@@ -84,14 +92,16 @@ ESP32, MPU6050, C++, Python &nbsp;·&nbsp; [Repository](https://github.com/lolia
 
 <br>
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/cabin-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/projects/cabin-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cabin-desktop-dark.svg">
   <img alt="Ten sensor readings feed a 6.4 KB convolutional network. Test results: 199 of 199 Normal, 200 of 200 Caution and 199 of 200 Alert windows correct." src="assets/projects/cabin-desktop-light.svg" width="100%">
 </picture>
+</p>
 
-### [AI Cabin Condition Monitor](https://github.com/loliamro/AI-Cabin-Condition-Monitor)
+### AI Cabin Condition Monitor
 
 A neural network small enough to run on an Arduino. It reads three seconds of temperature, light and motion, then labels a vehicle cabin Normal, Caution or Alert on an LCD, with no internet connection.
 
@@ -121,14 +131,16 @@ TensorFlow Lite Micro, Arduino Nano 33 BLE Sense, Python &nbsp;·&nbsp; [Reposit
 
 ## Leadership
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/leadership/timeline-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/leadership/timeline-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/leadership/timeline-desktop-dark.svg">
   <img alt="Timeline of leadership roles from December 2023 to today. The same roles and dates are listed below." src="assets/leadership/timeline-desktop-light.svg" width="100%">
 </picture>
+</p>
 
-**Current**
+#### Current
 
 **Chair**, IEEE Abu Dhabi University Student Branch<br>
 July 2026 – present. Leading the branch's reactivation, its executive team and its technical events.
@@ -142,7 +154,7 @@ July 2025 – present. Leading the conference's visual identity.
 **Python Community Lead**, ADU Cybersecurity Club<br>
 December 2023 – present. Running workshops and mentoring members in Python and machine learning.
 
-**Previous**
+#### Previous
 
 **Marketing Coordinator Lead**, ADU Student Council<br>
 August 2025 – July 2026. Elected by the student body.
