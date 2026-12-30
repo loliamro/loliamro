@@ -7,13 +7,13 @@
 </picture>
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/amrjallad/) &nbsp;·&nbsp; [Research](#research) &nbsp;·&nbsp; [Projects](#selected-projects) &nbsp;·&nbsp; [Leadership](#leadership) &nbsp;·&nbsp; [All repositories](https://github.com/loliamro?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/amrjallad/)&nbsp;&nbsp;·&nbsp; [Research](#research)&nbsp;&nbsp;·&nbsp; [Projects](#selected-projects)&nbsp;&nbsp;·&nbsp; [Leadership](#leadership)&nbsp;&nbsp;·&nbsp; [All repositories](https://github.com/loliamro?tab=repositories)
 
 I'm a senior Computer Engineering student at Abu Dhabi University, concentrating in Artificial Intelligence. I work where hardware meets inference: wearables that monitor patients, signal-processing pipelines for physiological data, and small models that run on the device itself. My research interest is AI for biomedical and medical applications, with a focus on cancer.
 
-**Education** &nbsp; B.Sc. Computer Engineering (AI), Abu Dhabi University, expected 2027<br>
-**Now** &nbsp; Publishing research and chairing the IEEE ADU Student Branch<br>
-**Based in** &nbsp; Abu Dhabi, United Arab Emirates
+- **Education:** B.Sc. Computer Engineering (AI), Abu Dhabi University, expected 2027
+- **Now:** Publishing research and chairing the IEEE ADU Student Branch
+- **Based in:** Abu Dhabi, United Arab Emirates
 
 ## Research
 
@@ -21,17 +21,17 @@ I'm a senior Computer Engineering student at Abu Dhabi University, concentrating
 
 A wrist-worn device that detects falls and unusual behavior on the microcontroller, with no cloud connection. It learns each wearer's normal motion during a 60-second calibration.
 
-**Area** &nbsp; Wearable health monitoring, edge computing<br>
-**Built with** &nbsp; ESP32, MPU6050, C++, Python<br>
-**Available on** &nbsp; [ResearchGate](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients) &nbsp;·&nbsp; [Implementation](https://github.com/loliamro/guardband-ai-fall-detection)
+- **Area:** Wearable health monitoring, edge computing
+- **Built with:** ESP32, MPU6050, C++, Python
+- **Available on:** [ResearchGate](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients)&nbsp;&nbsp;·&nbsp; [Implementation](https://github.com/loliamro/guardband-ai-fall-detection)
 
 ### AI-Powered Neuroadaptive Interfaces Using Wearable EEG-Based Brain-Computer Interfaces for Structural UI Adaptation
 
 How wearable EEG and AI can adapt the structure of a user interface to the user's brain signals.
 
-**Area** &nbsp; Brain-computer interfaces, human-computer interaction<br>
-**Topics** &nbsp; EEG, BCI, artificial intelligence<br>
-**Available on** &nbsp; [ResearchGate](https://www.researchgate.net/publication/407325981_AI-Powered_Neuroadaptive_Interfaces_Using_Wearable_EEG-Based_Brain-Computer_Interfaces_for_Structural_UI_Adaptation)
+- **Area:** Brain-computer interfaces, human-computer interaction
+- **Topics:** EEG, BCI, artificial intelligence
+- **Available on:** [ResearchGate](https://www.researchgate.net/publication/407325981_AI-Powered_Neuroadaptive_Interfaces_Using_Wearable_EEG-Based_Brain-Computer_Interfaces_for_Structural_UI_Adaptation)
 
 ## Selected projects
 
@@ -50,7 +50,7 @@ An autonomous Raspberry Pi 4 robot that cleans the perimeter of an arena and dou
 
 **Winner of the CEN425 IoT course competition.** I wrote the navigation, vision and dashboard software and designed the 3D-printed chassis.
 
-Raspberry Pi, Python, OpenCV, lgpio &nbsp;·&nbsp; [Repository](https://github.com/loliamro/Smart-Vacuum-Robot) &nbsp;·&nbsp; [Video](https://www.youtube.com/watch?v=FAOpOLqUXrA)
+Raspberry Pi, Python, OpenCV, lgpio&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/loliamro/Smart-Vacuum-Robot)&nbsp;&nbsp;·&nbsp; [Video](https://www.youtube.com/watch?v=FAOpOLqUXrA)
 
 <br>
 
@@ -69,7 +69,7 @@ Two filter chains for a recorded ECG. The first removes baseline drift and cuts 
 
 **All 24 heartbeats detected** in one 20-second recording, with a constant 42 ms delay that matches the filter's group delay.
 
-MATLAB, Chebyshev II and Butterworth IIR &nbsp;·&nbsp; [Repository](https://github.com/loliamro/ECG-IIR-Filter-Design) &nbsp;·&nbsp; [Report](https://github.com/loliamro/ECG-IIR-Filter-Design/blob/main/Lab2_Report.pdf)
+MATLAB, Chebyshev II and Butterworth IIR&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/loliamro/ECG-IIR-Filter-Design)&nbsp;&nbsp;·&nbsp; [Report](https://github.com/loliamro/ECG-IIR-Filter-Design/blob/main/Lab2_Report.pdf)
 
 <br>
 
@@ -88,7 +88,7 @@ The hardware behind the paper above. A six-state machine follows the sequence of
 
 **Passed all eight scripted bench scenarios**, including a 30-second walk with no false alarm. It is a prototype tuned on one user and has not been clinically validated.
 
-ESP32, MPU6050, C++, Python &nbsp;·&nbsp; [Repository](https://github.com/loliamro/guardband-ai-fall-detection)
+ESP32, MPU6050, C++, Python&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/loliamro/guardband-ai-fall-detection)
 
 <br>
 
@@ -107,27 +107,32 @@ A neural network small enough to run on an Arduino. It reads three seconds of te
 
 **598 of 599 test windows classified correctly (99.8%)** on a controlled dataset the team recorded itself. I handled the hardware and data collection in a team of three.
 
-TensorFlow Lite Micro, Arduino Nano 33 BLE Sense, Python &nbsp;·&nbsp; [Repository](https://github.com/loliamro/AI-Cabin-Condition-Monitor) &nbsp;·&nbsp; [Video](https://www.youtube.com/shorts/H5C3fHJLsO8)
+TensorFlow Lite Micro, Arduino Nano 33 BLE Sense, Python&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/loliamro/AI-Cabin-Condition-Monitor)&nbsp;&nbsp;·&nbsp; [Video](https://www.youtube.com/shorts/H5C3fHJLsO8)
 
 ## More projects
 
-**Robotics**<br>
-[Bluetooth Sumo Robot](https://github.com/loliamro/Bluetooth-Sumo-Robot): a PS4-controlled robot with an ESP32 radio, Arduino motor control and a 3D-printed wedge. Measured 15 m range and about 130 ms from joystick to motor. Team project.
+**Robotics**
 
-**Signal processing**<br>
-[Sound Recognition and Visualization](https://github.com/loliamro/Sound-Recognition-and-Visualization): a MATLAB app that records audio and shows its spectrum, power density and spectrogram, with an FIR noise filter written from scratch.
+- [Bluetooth Sumo Robot](https://github.com/loliamro/Bluetooth-Sumo-Robot): a PS4-controlled robot with an ESP32 radio, Arduino motor control and a 3D-printed wedge. Measured 15 m range and about 130 ms from joystick to motor. Team project.
 
-**Electronics**<br>
-[6 V Lead-Acid Battery Charger](https://github.com/loliamro/6V-Lead-Acid-Battery-Charger): a discrete series regulator taken from LTspice to a tested PCB, with 0.73% voltage regulation. Team project.<br>
-[RC High-Pass Filter](https://github.com/loliamro/RC-High-Pass-Filter): a 15.9 kHz first-order filter, simulated in Multisim and measured on a breadboard. Team project.
+**Signal processing**
 
-**Computer systems**<br>
-[CPU Scheduling Fairness Simulator](https://github.com/loliamro/CPU-Scheduling-Fairness-Simulator): six scheduling algorithms in C, compared across four workloads for speed and Jain's fairness index.
+- [Sound Recognition and Visualization](https://github.com/loliamro/Sound-Recognition-and-Visualization): a MATLAB app that records audio and shows its spectrum, power density and spectrogram, with an FIR noise filter written from scratch.
 
-**Data and tools**<br>
-[Researchly](https://github.com/loliamro/researchly): a Claude skill for planning research, reviewing literature and checking citations.<br>
-[F1 2025 Champion Predictor](https://github.com/loliamro/Predict-The-2025-F1-World-Champion-Using-Python-Pandas-Seaborn): projects final standings from each driver's early-season average.<br>
-[Student Grade Predictor](https://github.com/loliamro/Linear-Regression): linear regression on earlier grades, study time, failures and absences.
+**Electronics**
+
+- [6 V Lead-Acid Battery Charger](https://github.com/loliamro/6V-Lead-Acid-Battery-Charger): a discrete series regulator taken from LTspice to a tested PCB, with 0.73% voltage regulation. Team project.
+- [RC High-Pass Filter](https://github.com/loliamro/RC-High-Pass-Filter): a 15.9 kHz first-order filter, simulated in Multisim and measured on a breadboard. Team project.
+
+**Computer systems**
+
+- [CPU Scheduling Fairness Simulator](https://github.com/loliamro/CPU-Scheduling-Fairness-Simulator): six scheduling algorithms in C, compared across four workloads for speed and Jain's fairness index.
+
+**Data and tools**
+
+- [Researchly](https://github.com/loliamro/researchly): a Claude skill for planning research, reviewing literature and checking citations.
+- [F1 2025 Champion Predictor](https://github.com/loliamro/Predict-The-2025-F1-World-Champion-Using-Python-Pandas-Seaborn): projects final standings from each driver's early-season average.
+- [Student Grade Predictor](https://github.com/loliamro/Linear-Regression): linear regression on earlier grades, study time, failures and absences.
 
 ## Leadership
 
@@ -167,21 +172,22 @@ CEN425 Internet of Things, Abu Dhabi University
 **Outstanding Volunteer Award**<br>
 Abu Dhabi University Student Council, 2024
 
-**Certificates**<br>
-IBM: Machine Learning with Python<br>
-Google: MENA Tech Skill Initiative<br>
-Google Cloud: Responsible AI, Visual Inspection AI, BigQuery Insights, Natural Language API<br>
-ZainTECH × RIT Data Challenge: participant
+**Certificates**
+
+- IBM: Machine Learning with Python
+- Google: MENA Tech Skill Initiative
+- Google Cloud: Responsible AI, Visual Inspection AI, BigQuery Insights, Natural Language API
+- ZainTECH × RIT Data Challenge: participant
 
 ## Expertise
 
-**Programming** &nbsp; Python, C, C++, MATLAB<br>
-**Machine learning** &nbsp; TensorFlow, TensorFlow Lite Micro, scikit-learn, OpenCV<br>
-**Signal processing** &nbsp; IIR and FIR filter design, FFT and spectral analysis, ECG and audio<br>
-**Embedded and IoT** &nbsp; Raspberry Pi, ESP32, Arduino, I²C, UART, Bluetooth<br>
-**Electronics and CAD** &nbsp; LTspice, Multisim, EasyEDA, Autodesk Inventor, Fusion<br>
-**Data** &nbsp; NumPy, Pandas, Seaborn, BigQuery<br>
-**Development** &nbsp; Git, Linux, Google Cloud, Tkinter
+- **Programming:** Python, C, C++, MATLAB
+- **Machine learning:** TensorFlow, TensorFlow Lite Micro, scikit-learn, OpenCV
+- **Signal processing:** IIR and FIR filter design, FFT and spectral analysis, ECG and audio
+- **Embedded and IoT:** Raspberry Pi, ESP32, Arduino, I²C, UART, Bluetooth
+- **Electronics and CAD:** LTspice, Multisim, EasyEDA, Autodesk Inventor, Fusion
+- **Data:** NumPy, Pandas, Seaborn, BigQuery
+- **Development:** Git, Linux, Google Cloud, Tkinter
 
 ## Contact
 
