@@ -1,0 +1,28 @@
+name: Signs of life
+
+on:
+  schedule:
+    - cron: "17 0 * * *"   # every day, 04:17 in Abu Dhabi
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Draw the chart
+        run: python3 .github/signs-of-life/draw.py "$GITHUB_REPOSITORY_OWNER" assets/activity
+
+      - name: Save it
+        run: |
+          git add assets/activity
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Update Signs of life"
+          git push
