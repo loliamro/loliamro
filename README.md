@@ -1,19 +1,30 @@
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-desktop-dark.svg">
-  <img alt="Amr Jallad. Computer Engineering and Artificial Intelligence. Intelligent hardware and signal processing, with a research focus on biomedical and cancer applications." src="assets/hero/hero-desktop-light.svg" width="100%">
+  <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile.svg">
+  <img alt="Amr Jallad. Computer Engineering and Artificial Intelligence. Twenty-four white lines on black, each one a real recorded heartbeat." src="assets/hero/hero-desktop.svg" width="100%">
 </picture>
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/amrjallad/)&nbsp;&nbsp;·&nbsp; [Research](#research)&nbsp;&nbsp;·&nbsp; [Projects](#selected-projects)&nbsp;&nbsp;·&nbsp; [Leadership](#leadership)&nbsp;&nbsp;·&nbsp; [All repositories](https://github.com/loliamro?tab=repositories)
+<p>
+<a href="https://www.linkedin.com/in/amrjallad/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img alt="LinkedIn" src="assets/links/linkedin-light.svg" height="46"></picture></a>
+<a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/research-dark.svg"><img alt="Research papers" src="assets/links/research-light.svg" height="46"></picture></a>
+<a href="https://www.youtube.com/@amr_kamal_jallad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/youtube-dark.svg"><img alt="YouTube" src="assets/links/youtube-light.svg" height="46"></picture></a>
+</p>
 
 I'm a senior Computer Engineering student at Abu Dhabi University, concentrating in Artificial Intelligence. I work where hardware meets inference: wearables that monitor patients, signal-processing pipelines for physiological data, and small models that run on the device itself. My research interest is AI for biomedical and medical applications, with a focus on cancer.
 
 - **Education:** B.Sc. Computer Engineering (AI), Abu Dhabi University, expected 2027
 - **Now:** Publishing research and chairing the IEEE ADU Student Branch
 - **Based in:** Abu Dhabi, United Arab Emirates
+
+<p>
+<a href="https://github.com/amrjalad/ECG-IIR-Filter-Design"><picture>
+  <source media="(max-width: 600px)" srcset="assets/music/music-mobile.svg">
+  <img alt="A record player spinning a track called Heartbeat by Amr Jallad: a real 20-second ECG at 73 beats per minute." src="assets/music/music-desktop.svg" width="100%">
+</picture></a>
+</p>
+
+[Projects](#selected-projects)&nbsp;&nbsp;·&nbsp; [Leadership](#leadership)&nbsp;&nbsp;·&nbsp; [Expertise](#expertise)&nbsp;&nbsp;·&nbsp; [All repositories](https://github.com/amrjalad?tab=repositories)
 
 ## Research
 
@@ -23,7 +34,7 @@ A wrist-worn device that detects falls and unusual behavior on the microcontroll
 
 - **Area:** Wearable health monitoring, edge computing
 - **Built with:** ESP32, MPU6050, C++, Python
-- **Available on:** [ResearchGate](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients)&nbsp;&nbsp;·&nbsp; [Implementation](https://github.com/loliamro/guardband-ai-fall-detection)
+- **Available on:** [ResearchGate](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients)&nbsp;&nbsp;·&nbsp; [Implementation](https://github.com/amrjalad/guardband-ai-fall-detection)
 
 ### AI-Powered Neuroadaptive Interfaces Using Wearable EEG-Based Brain-Computer Interfaces for Structural UI Adaptation
 
@@ -50,7 +61,7 @@ An autonomous Raspberry Pi 4 robot that cleans the perimeter of an arena and dou
 
 **Winner of the CEN425 IoT course competition.** I wrote the navigation, vision and dashboard software and designed the 3D-printed chassis.
 
-Raspberry Pi, Python, OpenCV, lgpio&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/loliamro/Smart-Vacuum-Robot)&nbsp;&nbsp;·&nbsp; [Video](https://www.youtube.com/watch?v=FAOpOLqUXrA)
+Raspberry Pi, Python, OpenCV, lgpio&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/amrjalad/Smart-Vacuum-Robot)&nbsp;&nbsp;·&nbsp; [Video](https://www.youtube.com/watch?v=FAOpOLqUXrA)
 
 <br>
 
@@ -69,7 +80,7 @@ Two filter chains for a recorded ECG. The first removes baseline drift and cuts 
 
 **All 24 heartbeats detected** in one 20-second recording, with a constant 42 ms delay that matches the filter's group delay.
 
-MATLAB, Chebyshev II and Butterworth IIR&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/loliamro/ECG-IIR-Filter-Design)&nbsp;&nbsp;·&nbsp; [Report](https://github.com/loliamro/ECG-IIR-Filter-Design/blob/main/Lab2_Report.pdf)
+MATLAB, Chebyshev II and Butterworth IIR&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/amrjalad/ECG-IIR-Filter-Design)&nbsp;&nbsp;·&nbsp; [Report](https://github.com/amrjalad/ECG-IIR-Filter-Design/blob/main/Lab2_Report.pdf)
 
 <br>
 
@@ -88,7 +99,7 @@ The hardware behind the paper above. A six-state machine follows the sequence of
 
 **Passed all eight scripted bench scenarios**, including a 30-second walk with no false alarm. It is a prototype tuned on one user and has not been clinically validated.
 
-ESP32, MPU6050, C++, Python&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/loliamro/guardband-ai-fall-detection)
+ESP32, MPU6050, C++, Python&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/amrjalad/guardband-ai-fall-detection)
 
 <br>
 
@@ -107,32 +118,32 @@ A neural network small enough to run on an Arduino. It reads three seconds of te
 
 **598 of 599 test windows classified correctly (99.8%)** on a controlled dataset the team recorded itself. I handled the hardware and data collection in a team of three.
 
-TensorFlow Lite Micro, Arduino Nano 33 BLE Sense, Python&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/loliamro/AI-Cabin-Condition-Monitor)&nbsp;&nbsp;·&nbsp; [Video](https://www.youtube.com/shorts/H5C3fHJLsO8)
+TensorFlow Lite Micro, Arduino Nano 33 BLE Sense, Python&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/amrjalad/AI-Cabin-Condition-Monitor)&nbsp;&nbsp;·&nbsp; [Video](https://www.youtube.com/shorts/H5C3fHJLsO8)
 
 ## More projects
 
 **Robotics**
 
-- [Bluetooth Sumo Robot](https://github.com/loliamro/Bluetooth-Sumo-Robot): a PS4-controlled robot with an ESP32 radio, Arduino motor control and a 3D-printed wedge. Measured 15 m range and about 130 ms from joystick to motor. Team project.
+- [Bluetooth Sumo Robot](https://github.com/amrjalad/Bluetooth-Sumo-Robot): a PS4-controlled robot with an ESP32 radio, Arduino motor control and a 3D-printed wedge. Measured 15 m range and about 130 ms from joystick to motor. Team project.
 
 **Signal processing**
 
-- [Sound Recognition and Visualization](https://github.com/loliamro/Sound-Recognition-and-Visualization): a MATLAB app that records audio and shows its spectrum, power density and spectrogram, with an FIR noise filter written from scratch.
+- [Sound Recognition and Visualization](https://github.com/amrjalad/Sound-Recognition-and-Visualization): a MATLAB app that records audio and shows its spectrum, power density and spectrogram, with an FIR noise filter written from scratch.
 
 **Electronics**
 
-- [6 V Lead-Acid Battery Charger](https://github.com/loliamro/6V-Lead-Acid-Battery-Charger): a discrete series regulator taken from LTspice to a tested PCB, with 0.73% voltage regulation. Team project.
-- [RC High-Pass Filter](https://github.com/loliamro/RC-High-Pass-Filter): a 15.9 kHz first-order filter, simulated in Multisim and measured on a breadboard. Team project.
+- [6 V Lead-Acid Battery Charger](https://github.com/amrjalad/6V-Lead-Acid-Battery-Charger): a discrete series regulator taken from LTspice to a tested PCB, with 0.73% voltage regulation. Team project.
+- [RC High-Pass Filter](https://github.com/amrjalad/RC-High-Pass-Filter): a 15.9 kHz first-order filter, simulated in Multisim and measured on a breadboard. Team project.
 
 **Computer systems**
 
-- [CPU Scheduling Fairness Simulator](https://github.com/loliamro/CPU-Scheduling-Fairness-Simulator): six scheduling algorithms in C, compared across four workloads for speed and Jain's fairness index.
+- [CPU Scheduling Fairness Simulator](https://github.com/amrjalad/CPU-Scheduling-Fairness-Simulator): six scheduling algorithms in C, compared across four workloads for speed and Jain's fairness index.
 
 **Data and tools**
 
-- [Researchly](https://github.com/loliamro/researchly): a Claude skill for planning research, reviewing literature and checking citations.
-- [F1 2025 Champion Predictor](https://github.com/loliamro/Predict-The-2025-F1-World-Champion-Using-Python-Pandas-Seaborn): projects final standings from each driver's early-season average.
-- [Student Grade Predictor](https://github.com/loliamro/Linear-Regression): linear regression on earlier grades, study time, failures and absences.
+- [Researchly](https://github.com/amrjalad/researchly): a Claude skill for planning research, reviewing literature and checking citations.
+- [F1 2025 Champion Predictor](https://github.com/amrjalad/Predict-The-2025-F1-World-Champion-Using-Python-Pandas-Seaborn): projects final standings from each driver's early-season average.
+- [Student Grade Predictor](https://github.com/amrjalad/Linear-Regression): linear regression on earlier grades, study time, failures and absences.
 
 ## Leadership
 
@@ -191,4 +202,9 @@ Abu Dhabi University Student Council, 2024
 
 ## Contact
 
-The best way to reach me is [LinkedIn](https://www.linkedin.com/in/amrjallad/).
+The best way to reach me is LinkedIn.
+
+- **LinkedIn:** [amrjallad](https://www.linkedin.com/in/amrjallad/)
+- **YouTube:** [Engineer Amr](https://www.youtube.com/@amr_kamal_jallad)
+- **ResearchGate:** [GuardBand AI](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients)&nbsp;&nbsp;·&nbsp; [Neuroadaptive Interfaces](https://www.researchgate.net/publication/407325981_AI-Powered_Neuroadaptive_Interfaces_Using_Wearable_EEG-Based_Brain-Computer_Interfaces_for_Structural_UI_Adaptation)
+- **GitHub:** [amrjalad](https://github.com/amrjalad)
