@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile.svg">
-  <img alt="Amr Jalad. Computer Engineering and Artificial Intelligence. Twenty-four white lines on black, each one a real recorded heartbeat." src="assets/hero/hero-desktop.svg" width="100%">
+  <img alt="Amr Jalad. Computer Engineering and Artificial Intelligence. Twenty-four white lines on black, each one a real recorded heartbeat. The lines bend to spell: Black like Wakanda, let me remind ya (Oh)." src="assets/hero/hero-desktop.svg" width="100%">
 </picture>
 </p>
 
