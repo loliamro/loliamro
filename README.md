@@ -29,6 +29,13 @@ I build things that sense the real world. One is a wristband that notices when s
 <a href="https://github.com/amrjalad?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/repositories-dark.svg"><img alt="All repositories" src="assets/links/repositories-light.svg" height="40"></picture></a>
 </p>
 
+<p>
+<a href="https://github.com/amrjalad"><picture>
+  <source media="(max-width: 600px)" srcset="assets/activity/life-mobile.svg">
+  <img alt="Signs of life. My year of GitHub contributions as white squares on black, which then evolve by the rules of the Game of Life." src="assets/activity/life-desktop.svg" width="100%">
+</picture></a>
+</p>
+
 ## Research
 
 ### GuardBand AI
@@ -178,6 +185,28 @@ It also flags tremors, slow collapses and long stretches without movement.
 <a href="https://www.youtube.com/shorts/H5C3fHJLsO8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/video-dark.svg"><img alt="Watch the cabin monitor on YouTube" src="assets/links/video-light.svg" height="36"></picture></a>
 </p>
 
+## Your turn
+
+Three questions. Click your answer.
+
+**1. You feel 0.5 g, then a 2.1 g spike, then nothing moves. What does my wristband think?**
+
+<details><summary>You sat down</summary><br>Nope. Sitting down isn't a free fall.<br><br></details>
+<details><summary>You fell</summary><br><b>Yes.</b> Free fall, impact, stillness. That order is what it looks for.<br><br></details>
+<details><summary>You waved at someone</summary><br>Nope. A wave doesn't end in total stillness.<br><br></details>
+
+**2. My robot needs a 90° turn. When does it stop turning?**
+
+<details><summary>Exactly at 90°</summary><br>Nope. That's what I tried first, and it kept overshooting.<br><br></details>
+<details><summary>Between 84.8 and 88°</summary><br><b>Yes.</b> It stops a little early so it doesn't overshoot.<br><br></details>
+<details><summary>When it hits the wall</summary><br>Harsh. It stops 25 cm before the wall.<br><br></details>
+
+**3. How big is the neural network in my cabin monitor?**
+
+<details><summary>6.4 KB</summary><br><b>Yes.</b> Just 1,011 parameters, running on an Arduino.<br><br></details>
+<details><summary>6.4 MB</summary><br>Nope. About a thousand times too big.<br><br></details>
+<details><summary>6.4 GB</summary><br>Nope. The Arduino would like a word.<br><br></details>
+
 ## More stuff I've built
 
 <a href="https://github.com/amrjalad/Bluetooth-Sumo-Robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/sumo-dark.svg"><img alt="Bluetooth Sumo Robot" src="assets/links/sumo-light.svg" height="36"></picture></a><br>
@@ -203,15 +232,6 @@ A small filter, simulated and then measured on a breadboard. Team project.
 
 <a href="https://github.com/amrjalad/Linear-Regression"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/grades-dark.svg"><img alt="Student Grade Predictor" src="assets/links/grades-light.svg" height="36"></picture></a><br>
 Predicts grades from study time, absences and past results.
-
-## My year on GitHub
-
-<p>
-<a href="https://github.com/amrjalad"><picture>
-  <source media="(max-width: 600px)" srcset="assets/activity/life-mobile.svg">
-  <img alt="A year of GitHub contributions as white squares on black, which then evolve by the rules of the Game of Life." src="assets/activity/life-desktop.svg" width="100%">
-</picture></a>
-</p>
 
 ## Leadership
 
