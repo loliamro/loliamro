@@ -6,6 +6,10 @@
 </p>
 
 <p>
+<a href="https://open.spotify.com/track/4Z5KKoBGxpJo8YbDcGQXd5"><img alt="Listen to Secondhand (feat. Rema) by Don Toliver, Rema on Spotify" src="assets/music/song.svg" height="68"></a>
+</p>
+
+<p>
 <a href="https://www.linkedin.com/in/amrjallad/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img alt="LinkedIn" src="assets/links/linkedin-light.svg" height="40"></picture></a>
 <a href="https://www.youtube.com/@amr_kamal_jallad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/youtube-dark.svg"><img alt="YouTube" src="assets/links/youtube-light.svg" height="40"></picture></a>
 <a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/research-dark.svg"><img alt="Research papers" src="assets/links/research-light.svg" height="40"></picture></a>
