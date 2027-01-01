@@ -6,9 +6,9 @@
 </p>
 
 <p>
-<a href="https://www.linkedin.com/in/amrjallad/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img alt="LinkedIn" src="assets/links/linkedin-light.svg" height="46"></picture></a>
-<a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/research-dark.svg"><img alt="Research papers" src="assets/links/research-light.svg" height="46"></picture></a>
-<a href="https://www.youtube.com/@amr_kamal_jallad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/youtube-dark.svg"><img alt="YouTube" src="assets/links/youtube-light.svg" height="46"></picture></a>
+<a href="https://www.linkedin.com/in/amrjallad/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img alt="LinkedIn" src="assets/links/linkedin-light.svg" height="40"></picture></a>
+<a href="https://www.youtube.com/@amr_kamal_jallad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/youtube-dark.svg"><img alt="YouTube" src="assets/links/youtube-light.svg" height="40"></picture></a>
+<a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/research-dark.svg"><img alt="Research papers" src="assets/links/research-light.svg" height="40"></picture></a>
 </p>
 
 I'm a senior Computer Engineering student at Abu Dhabi University, concentrating in Artificial Intelligence. I work where hardware meets inference: wearables that monitor patients, signal-processing pipelines for physiological data, and small models that run on the device itself. My research interest is AI for biomedical and medical applications, with a focus on cancer.
