@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile.svg">
-  <img alt="Amr Jallad. Computer Engineering and Artificial Intelligence. Twenty-four white lines on black, each one a real recorded heartbeat." src="assets/hero/hero-desktop.svg" width="100%">
+  <img alt="Amr Jalad. Computer Engineering and Artificial Intelligence. Twenty-four white lines on black, each one a real recorded heartbeat." src="assets/hero/hero-desktop.svg" width="100%">
 </picture>
 </p>
 
@@ -18,7 +18,7 @@ I build things that sense the real world. What I want to work on most is AI for 
 <p>
 <a href="https://github.com/amrjalad/ECG-IIR-Filter-Design"><picture>
   <source media="(max-width: 600px)" srcset="assets/music/music-mobile.svg">
-  <img alt="A record player spinning a track called Heartbeat by Amr Jallad: a real 20-second ECG at 73 beats per minute." src="assets/music/music-desktop.svg" width="100%">
+  <img alt="A record player spinning a track called Heartbeat by Amr Jalad: a real 20-second ECG at 73 beats per minute." src="assets/music/music-desktop.svg" width="100%">
 </picture></a>
 </p>
 
