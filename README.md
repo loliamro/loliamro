@@ -11,9 +11,9 @@
 <a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/research-dark.svg"><img alt="Research papers" src="assets/links/research-light.svg" height="40"></picture></a>
 </p>
 
-Hey, I'm Amr. I study computer engineering and AI at Abu Dhabi University, and I graduate in 2027.
+Hey, I'm Amr. I study computer engineering and AI at Abu Dhabi University, class of 2027.
 
-I build things that sense the real world. One is a wristband that notices when someone falls. Another is a robot vacuum that won a competition. What I want to work on most is AI for medicine, especially cancer.
+I build things that sense the real world. What I want to work on most is AI for medicine, especially cancer.
 
 <p>
 <a href="https://github.com/amrjalad/ECG-IIR-Filter-Design"><picture>
@@ -38,26 +38,26 @@ I build things that sense the real world. One is a wristband that notices when s
 
 ## Research
 
-### GuardBand AI
-
-A wristband that detects falls in elderly people. It spends 60 seconds learning how you move, then does everything on the chip. No cloud.
-
-<sub>GuardBand AI: A Wearable Edge-Computing System for Real-Time Fall Detection and Behavioral Anomaly Monitoring in Elderly Patients</sub>
+**GuardBand AI.** A wristband that detects falls in elderly people, with no cloud.
 
 <p>
 <a href="https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/paper-dark.svg"><img alt="Read the GuardBand paper on ResearchGate" src="assets/links/paper-light.svg" height="36"></picture></a>
 <a href="https://github.com/amrjalad/guardband-ai-fall-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/code-dark.svg"><img alt="GuardBand code" src="assets/links/code-light.svg" height="36"></picture></a>
 </p>
 
-### Neuroadaptive interfaces
-
-What if an app could rearrange itself based on your brain signals? This paper looks at doing that with a wearable EEG.
-
-<sub>AI-Powered Neuroadaptive Interfaces Using Wearable EEG-Based Brain-Computer Interfaces for Structural UI Adaptation</sub>
+**Neuroadaptive interfaces.** Apps that rearrange themselves using your brain signals.
 
 <p>
 <a href="https://www.researchgate.net/publication/407325981_AI-Powered_Neuroadaptive_Interfaces_Using_Wearable_EEG-Based_Brain-Computer_Interfaces_for_Structural_UI_Adaptation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/paper-dark.svg"><img alt="Read the neuroadaptive interfaces paper on ResearchGate" src="assets/links/paper-light.svg" height="36"></picture></a>
 </p>
+
+<details>
+<summary><b>Full paper titles</b></summary>
+
+- GuardBand AI: A Wearable Edge-Computing System for Real-Time Fall Detection and Behavioral Anomaly Monitoring in Elderly Patients
+- AI-Powered Neuroadaptive Interfaces Using Wearable EEG-Based Brain-Computer Interfaces for Structural UI Adaptation
+
+</details>
 
 ## Projects
 
@@ -72,7 +72,7 @@ What if an app could rearrange itself based on your brain signals? This paper lo
 
 ### Smart Vacuum Robot
 
-**Won the CEN425 IoT course competition.** It cleans on its own, streams live video and messages me on Telegram when something moves. I wrote the software and designed the 3D-printed body.
+**Won the CEN425 IoT course competition.** It cleans on its own and doubles as a security camera. I wrote the software and designed the body.
 
 <details>
 <summary><b>How it drives</b></summary>
@@ -103,7 +103,7 @@ What if an app could rearrange itself based on your brain signals? This paper lo
 
 ### ECG filters
 
-**Found all 24 heartbeats** in a 20-second recording. One set of filters cleans the signal. The other strips it down until only the beats are left. The heartbeats at the top of this page come from here.
+**Found all 24 heartbeats** in a 20-second recording. The heartbeats at the top of this page come from here.
 
 <details>
 <summary><b>The filters</b></summary>
@@ -136,7 +136,7 @@ The band-pass is great for counting beats and bad for diagnosis, because it remo
 
 ### GuardBand
 
-**Passed all 8 of its bench tests** with under $15 of parts. This is the wristband from the paper. It's still a prototype tuned on one person, not a medical device.
+**Passed all 8 of its bench tests** with under $15 of parts. Still a prototype, not a medical device.
 
 <details>
 <summary><b>How it spots a fall</b></summary>
@@ -167,7 +167,7 @@ It also flags tremors, slow collapses and long stretches without movement.
 
 ### Cabin monitor
 
-**Got 598 of 599 test samples right** with a neural network that fits in 6.4 KB. It runs on an Arduino and beeps when a car cabin gets too hot. We recorded the data ourselves in controlled conditions. Team of three, and I did the hardware and data collection.
+**Got 598 of 599 test samples right** with a neural network that fits in 6.4 KB. It beeps when a car cabin gets too hot. Team of three, tested on data we recorded ourselves. I did the hardware and data collection.
 
 <details>
 <summary><b>The three states</b></summary>
@@ -187,51 +187,31 @@ It also flags tremors, slow collapses and long stretches without movement.
 
 ## Your turn
 
-Three questions. Click your answer.
+My robot needs a 90° turn. When does it stop turning? Click your answer.
 
-**1. You feel 0.5 g, then a 2.1 g spike, then nothing moves. What does my wristband think?**
-
-<details><summary>You sat down</summary><br>Nope. Sitting down isn't a free fall.<br><br></details>
-<details><summary>You fell</summary><br><b>Yes.</b> Free fall, impact, stillness. That order is what it looks for.<br><br></details>
-<details><summary>You waved at someone</summary><br>Nope. A wave doesn't end in total stillness.<br><br></details>
-
-**2. My robot needs a 90° turn. When does it stop turning?**
-
-<details><summary>Exactly at 90°</summary><br>Nope. That's what I tried first, and it kept overshooting.<br><br></details>
-<details><summary>Between 84.8 and 88°</summary><br><b>Yes.</b> It stops a little early so it doesn't overshoot.<br><br></details>
+<details><summary>Exactly at 90°</summary><br>Nope. That always overshot.<br><br></details>
+<details><summary>Between 84.8 and 88°</summary><br><b>Yes.</b> It stops a little early and lands right.<br><br></details>
 <details><summary>When it hits the wall</summary><br>Harsh. It stops 25 cm before the wall.<br><br></details>
-
-**3. How big is the neural network in my cabin monitor?**
-
-<details><summary>6.4 KB</summary><br><b>Yes.</b> Just 1,011 parameters, running on an Arduino.<br><br></details>
-<details><summary>6.4 MB</summary><br>Nope. About a thousand times too big.<br><br></details>
-<details><summary>6.4 GB</summary><br>Nope. The Arduino would like a word.<br><br></details>
 
 ## More stuff I've built
 
-<a href="https://github.com/amrjalad/Bluetooth-Sumo-Robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/sumo-dark.svg"><img alt="Bluetooth Sumo Robot" src="assets/links/sumo-light.svg" height="36"></picture></a><br>
-A sumo robot you drive with a PS4 controller. Team project.
+**Robots and circuits**, all team projects
 
-<a href="https://github.com/amrjalad/6V-Lead-Acid-Battery-Charger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/charger-dark.svg"><img alt="6 V Battery Charger" src="assets/links/charger-light.svg" height="36"></picture></a><br>
-From simulation to a real, tested circuit board. Team project.
+<p>
+<a href="https://github.com/amrjalad/Bluetooth-Sumo-Robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/sumo-dark.svg"><img alt="Bluetooth Sumo Robot, driven with a PS4 controller" src="assets/links/sumo-light.svg" height="36"></picture></a>
+<a href="https://github.com/amrjalad/6V-Lead-Acid-Battery-Charger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/charger-dark.svg"><img alt="6 V Battery Charger" src="assets/links/charger-light.svg" height="36"></picture></a>
+<a href="https://github.com/amrjalad/RC-High-Pass-Filter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/rc-dark.svg"><img alt="RC High-Pass Filter" src="assets/links/rc-light.svg" height="36"></picture></a>
+</p>
 
-<a href="https://github.com/amrjalad/Sound-Recognition-and-Visualization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/sound-dark.svg"><img alt="Sound Recognition and Visualization" src="assets/links/sound-light.svg" height="36"></picture></a><br>
-Records audio in MATLAB and shows you the frequencies inside it.
+**Software and data**
 
-<a href="https://github.com/amrjalad/CPU-Scheduling-Fairness-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/cpu-dark.svg"><img alt="CPU Scheduling Fairness Simulator" src="assets/links/cpu-light.svg" height="36"></picture></a><br>
-Six scheduling algorithms in C. Which one is actually fair?
-
-<a href="https://github.com/amrjalad/Predict-The-2025-F1-World-Champion-Using-Python-Pandas-Seaborn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/f1-dark.svg"><img alt="F1 2025 Champion Predictor" src="assets/links/f1-light.svg" height="36"></picture></a><br>
-Guessing the 2025 champion from early-season results.
-
-<a href="https://github.com/amrjalad/researchly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/researchly-dark.svg"><img alt="Researchly" src="assets/links/researchly-light.svg" height="36"></picture></a><br>
-A Claude skill for planning research and checking citations.
-
-<a href="https://github.com/amrjalad/RC-High-Pass-Filter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/rc-dark.svg"><img alt="RC High-Pass Filter" src="assets/links/rc-light.svg" height="36"></picture></a><br>
-A small filter, simulated and then measured on a breadboard. Team project.
-
-<a href="https://github.com/amrjalad/Linear-Regression"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/grades-dark.svg"><img alt="Student Grade Predictor" src="assets/links/grades-light.svg" height="36"></picture></a><br>
-Predicts grades from study time, absences and past results.
+<p>
+<a href="https://github.com/amrjalad/Sound-Recognition-and-Visualization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/sound-dark.svg"><img alt="Sound Recognition and Visualization" src="assets/links/sound-light.svg" height="36"></picture></a>
+<a href="https://github.com/amrjalad/CPU-Scheduling-Fairness-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/cpu-dark.svg"><img alt="CPU Scheduling Fairness Simulator" src="assets/links/cpu-light.svg" height="36"></picture></a>
+<a href="https://github.com/amrjalad/Predict-The-2025-F1-World-Champion-Using-Python-Pandas-Seaborn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/f1-dark.svg"><img alt="F1 2025 Champion Predictor" src="assets/links/f1-light.svg" height="36"></picture></a>
+<a href="https://github.com/amrjalad/Linear-Regression"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/grades-dark.svg"><img alt="Student Grade Predictor" src="assets/links/grades-light.svg" height="36"></picture></a>
+<a href="https://github.com/amrjalad/researchly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/researchly-dark.svg"><img alt="Researchly, a Claude skill for research" src="assets/links/researchly-light.svg" height="36"></picture></a>
+</p>
 
 ## Leadership
 
@@ -244,20 +224,11 @@ Predicts grades from study time, absences and past results.
 </picture></a>
 </p>
 
-**Chair**, IEEE ADU Student Branch<br>
-Since July 2026. Getting the branch active again.
-
-**Senior Advisor**, Google Developer Groups on Campus, ADU<br>
-Since September 2026. Before that, Co-Lead from July 2025 and AI Lead from October 2024 to August 2025.
-
-**Under-Secretary-General of Design**, ADU Model United Nations<br>
-Since July 2025. I run how the conference looks.
-
-**Python Community Lead**, ADU Cybersecurity Club<br>
-Since December 2023. I teach Python and machine learning workshops.
-
-**Marketing Coordinator Lead**, ADU Student Council<br>
-August 2025 to July 2026. Elected by students.
+- **Chair**, IEEE ADU Student Branch. Since July 2026.
+- **Senior Advisor**, Google Developer Groups, ADU. Since September 2026, after Co-Lead and AI Lead.
+- **Under-Secretary-General of Design**, ADU Model United Nations. Since July 2025.
+- **Python Community Lead**, ADU Cybersecurity Club. Since December 2023.
+- **Marketing Coordinator Lead**, ADU Student Council. August 2025 to July 2026.
 
 ## Wins
 
