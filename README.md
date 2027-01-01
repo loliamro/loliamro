@@ -11,11 +11,9 @@
 <a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/research-dark.svg"><img alt="Research papers" src="assets/links/research-light.svg" height="40"></picture></a>
 </p>
 
-I'm a senior Computer Engineering student at Abu Dhabi University, concentrating in Artificial Intelligence. I work where hardware meets inference: wearables that monitor patients, signal-processing pipelines for physiological data, and small models that run on the device itself. My research interest is AI for biomedical and medical applications, with a focus on cancer.
+Hey, I'm Amr. I study computer engineering and AI at Abu Dhabi University, and I graduate in 2027.
 
-- **Education:** B.Sc. Computer Engineering (AI), Abu Dhabi University, expected 2027
-- **Now:** Publishing research and chairing the IEEE ADU Student Branch
-- **Based in:** Abu Dhabi, United Arab Emirates
+I build things that sense the real world. One is a wristband that notices when someone falls. Another is a robot vacuum that won a competition. What I want to work on most is AI for medicine, especially cancer.
 
 <p>
 <a href="https://github.com/amrjalad/ECG-IIR-Filter-Design"><picture>
@@ -24,187 +22,253 @@ I'm a senior Computer Engineering student at Abu Dhabi University, concentrating
 </picture></a>
 </p>
 
-[Projects](#selected-projects)&nbsp;&nbsp;·&nbsp; [Leadership](#leadership)&nbsp;&nbsp;·&nbsp; [Expertise](#expertise)&nbsp;&nbsp;·&nbsp; [All repositories](https://github.com/amrjalad?tab=repositories)
+<p>
+<a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/projects-dark.svg"><img alt="Projects" src="assets/links/projects-light.svg" height="40"></picture></a>
+<a href="#leadership"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/leadership-dark.svg"><img alt="Leadership" src="assets/links/leadership-light.svg" height="40"></picture></a>
+<a href="#expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/expertise-dark.svg"><img alt="Expertise" src="assets/links/expertise-light.svg" height="40"></picture></a>
+<a href="https://github.com/amrjalad?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/repositories-dark.svg"><img alt="All repositories" src="assets/links/repositories-light.svg" height="40"></picture></a>
+</p>
 
 ## Research
 
-### GuardBand AI: A Wearable Edge-Computing System for Real-Time Fall Detection and Behavioral Anomaly Monitoring in Elderly Patients
+### GuardBand AI
 
-A wrist-worn device that detects falls and unusual behavior on the microcontroller, with no cloud connection. It learns each wearer's normal motion during a 60-second calibration.
+A wristband that detects falls in elderly people. It spends 60 seconds learning how you move, then does everything on the chip. No cloud.
 
-- **Area:** Wearable health monitoring, edge computing
-- **Built with:** ESP32, MPU6050, C++, Python
-- **Available on:** [ResearchGate](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients)&nbsp;&nbsp;·&nbsp; [Implementation](https://github.com/amrjalad/guardband-ai-fall-detection)
-
-### AI-Powered Neuroadaptive Interfaces Using Wearable EEG-Based Brain-Computer Interfaces for Structural UI Adaptation
-
-How wearable EEG and AI can adapt the structure of a user interface to the user's brain signals.
-
-- **Area:** Brain-computer interfaces, human-computer interaction
-- **Topics:** EEG, BCI, artificial intelligence
-- **Available on:** [ResearchGate](https://www.researchgate.net/publication/407325981_AI-Powered_Neuroadaptive_Interfaces_Using_Wearable_EEG-Based_Brain-Computer_Interfaces_for_Structural_UI_Adaptation)
-
-## Selected projects
+<sub>GuardBand AI: A Wearable Edge-Computing System for Real-Time Fall Detection and Behavioral Anomaly Monitoring in Elderly Patients</sub>
 
 <p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/robot-mobile-dark.webp">
-  <source media="(max-width: 600px)" srcset="assets/projects/robot-mobile-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/robot-desktop-dark.webp">
-  <img alt="Smart Vacuum Robot seen from the front and with its cover off, beside its route: two laps of a 2 m by 1 m arena with eight 90 degree turns." src="assets/projects/robot-desktop-light.webp" width="100%">
-</picture>
+<a href="https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/paper-dark.svg"><img alt="Read the GuardBand paper on ResearchGate" src="assets/links/paper-light.svg" height="36"></picture></a>
+<a href="https://github.com/amrjalad/guardband-ai-fall-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/code-dark.svg"><img alt="GuardBand code" src="assets/links/code-light.svg" height="36"></picture></a>
+</p>
+
+### Neuroadaptive interfaces
+
+What if an app could rearrange itself based on your brain signals? This paper looks at doing that with a wearable EEG.
+
+<sub>AI-Powered Neuroadaptive Interfaces Using Wearable EEG-Based Brain-Computer Interfaces for Structural UI Adaptation</sub>
+
+<p>
+<a href="https://www.researchgate.net/publication/407325981_AI-Powered_Neuroadaptive_Interfaces_Using_Wearable_EEG-Based_Brain-Computer_Interfaces_for_Structural_UI_Adaptation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/paper-dark.svg"><img alt="Read the neuroadaptive interfaces paper on ResearchGate" src="assets/links/paper-light.svg" height="36"></picture></a>
+</p>
+
+## Projects
+
+<p>
+<a href="https://github.com/amrjalad/Smart-Vacuum-Robot"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/robot-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/projects/robot-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/robot-desktop-dark.svg">
+  <img alt="Smart Vacuum Robot seen from the front and with its cover off, beside its route: two laps of a 2 m by 1 m arena with eight 90 degree turns. A marker drives the route." src="assets/projects/robot-desktop-light.svg" width="100%">
+</picture></a>
 </p>
 
 ### Smart Vacuum Robot
 
-An autonomous Raspberry Pi 4 robot that cleans the perimeter of an arena and doubles as a security camera. A gyroscope stops each turn inside an 84.8–88° window, which cured the overshoot of a single target angle. An ultrasonic sensor stops it 25 cm from walls, and a web dashboard streams live video with motion detection and Telegram alerts.
+**Won the CEN425 IoT course competition.** It cleans on its own, streams live video and messages me on Telegram when something moves. I wrote the software and designed the 3D-printed body.
 
-**Winner of the CEN425 IoT course competition.** I wrote the navigation, vision and dashboard software and designed the 3D-printed chassis.
+<details>
+<summary><b>How it drives</b></summary>
 
-Raspberry Pi, Python, OpenCV, lgpio&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/amrjalad/Smart-Vacuum-Robot)&nbsp;&nbsp;·&nbsp; [Video](https://www.youtube.com/watch?v=FAOpOLqUXrA)
+1. Keeps still and reads the gyroscope 500 times to cancel drift.
+2. Waits for me to press Start.
+3. Drives until a wall is 25 cm away.
+4. Turns right until the gyroscope reads 84.8 to 88°. Aiming for one exact angle always overshot.
+5. Stops after two laps and sends a report.
+
+</details>
+
+<p>
+<a href="https://github.com/amrjalad/Smart-Vacuum-Robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/code-dark.svg"><img alt="Smart Vacuum Robot code" src="assets/links/code-light.svg" height="36"></picture></a>
+<a href="https://www.youtube.com/watch?v=FAOpOLqUXrA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/video-dark.svg"><img alt="Watch the robot on YouTube" src="assets/links/video-light.svg" height="36"></picture></a>
+</p>
 
 <br>
 
 <p>
-<picture>
+<a href="https://github.com/amrjalad/ECG-IIR-Filter-Design"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/ecg-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/projects/ecg-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/ecg-desktop-dark.svg">
   <img alt="Four seconds of a real ECG in three stages: recorded, cleaned, and filtered to the QRS band with every heartbeat marked." src="assets/projects/ecg-desktop-light.svg" width="100%">
-</picture>
+</picture></a>
 </p>
 
-### ECG IIR Filter Design
+### ECG filters
 
-Two filter chains for a recorded ECG. The first removes baseline drift and cuts noise above 50 Hz by 43 dB while keeping the P, QRS and T waves. The second isolates the 5–26 Hz QRS band for beat detection.
+**Found all 24 heartbeats** in a 20-second recording. One set of filters cleans the signal. The other strips it down until only the beats are left. The heartbeats at the top of this page come from here.
 
-**All 24 heartbeats detected** in one 20-second recording, with a constant 42 ms delay that matches the filter's group delay.
+<details>
+<summary><b>The filters</b></summary>
 
-MATLAB, Chebyshev II and Butterworth IIR&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/amrjalad/ECG-IIR-Filter-Design)&nbsp;&nbsp;·&nbsp; [Report](https://github.com/amrjalad/ECG-IIR-Filter-Design/blob/main/Lab2_Report.pdf)
+| Filter | Type | Edges | Order |
+|:--|:--|:--|--:|
+| High-pass | Chebyshev II | 0.5 / 0.67 Hz | 5 |
+| Low-pass | Chebyshev II | 40 / 50 Hz | 9 |
+| Band-pass | Butterworth | 5–26 Hz | 12 |
+
+The band-pass is great for counting beats and bad for diagnosis, because it removes parts of the wave a doctor needs.
+
+</details>
+
+<p>
+<a href="https://github.com/amrjalad/ECG-IIR-Filter-Design"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/code-dark.svg"><img alt="ECG filter code" src="assets/links/code-light.svg" height="36"></picture></a>
+<a href="https://github.com/amrjalad/ECG-IIR-Filter-Design/blob/main/Lab2_Report.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/report-dark.svg"><img alt="ECG filter report" src="assets/links/report-light.svg" height="36"></picture></a>
+</p>
 
 <br>
 
 <p>
-<picture>
+<a href="https://github.com/amrjalad/guardband-ai-fall-detection"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/guardband-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/projects/guardband-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/guardband-desktop-dark.svg">
   <img alt="Thirty seconds of acceleration recorded by the GuardBand wrist prototype, crossing the 1.8 g impact threshold once." src="assets/projects/guardband-desktop-light.svg" width="100%">
-</picture>
+</picture></a>
 </p>
 
-### GuardBand: AI Fall Detection
+### GuardBand
 
-The hardware behind the paper above. A six-state machine follows the sequence of a fall, from free fall to impact to stillness, while a personal statistical baseline flags tremor, slow collapse and long inactivity. Sensors are read at 100 Hz and streamed over Wi-Fi to a Python dashboard. The parts cost under $15.
+**Passed all 8 of its bench tests** with under $15 of parts. This is the wristband from the paper. It's still a prototype tuned on one person, not a medical device.
 
-**Passed all eight scripted bench scenarios**, including a 30-second walk with no false alarm. It is a prototype tuned on one user and has not been clinically validated.
+<details>
+<summary><b>How it spots a fall</b></summary>
 
-ESP32, MPU6050, C++, Python&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/amrjalad/guardband-ai-fall-detection)
+1. Free fall: acceleration drops below 0.6 g.
+2. Impact: it spikes above 1.8 g.
+3. Stillness: the person stops moving.
+4. Emergency: the countdown runs out.
+
+It also flags tremors, slow collapses and long stretches without movement.
+
+</details>
+
+<p>
+<a href="https://github.com/amrjalad/guardband-ai-fall-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/code-dark.svg"><img alt="GuardBand code" src="assets/links/code-light.svg" height="36"></picture></a>
+</p>
 
 <br>
 
 <p>
-<picture>
+<a href="https://github.com/amrjalad/AI-Cabin-Condition-Monitor"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/cabin-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/projects/cabin-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cabin-desktop-dark.svg">
   <img alt="Ten sensor readings feed a 6.4 KB convolutional network. Test results: 199 of 199 Normal, 200 of 200 Caution and 199 of 200 Alert windows correct." src="assets/projects/cabin-desktop-light.svg" width="100%">
-</picture>
+</picture></a>
 </p>
 
-### AI Cabin Condition Monitor
+### Cabin monitor
 
-A neural network small enough to run on an Arduino. It reads three seconds of temperature, light and motion, then labels a vehicle cabin Normal, Caution or Alert on an LCD, with no internet connection.
+**Got 598 of 599 test samples right** with a neural network that fits in 6.4 KB. It runs on an Arduino and beeps when a car cabin gets too hot. We recorded the data ourselves in controlled conditions. Team of three, and I did the hardware and data collection.
 
-**598 of 599 test windows classified correctly (99.8%)** on a controlled dataset the team recorded itself. I handled the hardware and data collection in a team of three.
+<details>
+<summary><b>The three states</b></summary>
 
-TensorFlow Lite Micro, Arduino Nano 33 BLE Sense, Python&nbsp;&nbsp;·&nbsp; [Repository](https://github.com/amrjalad/AI-Cabin-Condition-Monitor)&nbsp;&nbsp;·&nbsp; [Video](https://www.youtube.com/shorts/H5C3fHJLsO8)
+| State | What's happening | Temperature | Buzzer |
+|:--|:--|:--|:--|
+| **Normal** | AC on | 22–26 °C | None |
+| **Caution** | AC off, heating up | 30–37 °C | One beep |
+| **Alert** | Peak heat, strong motion | 42–48 °C | Three beeps |
 
-## More projects
+</details>
 
-**Robotics**
+<p>
+<a href="https://github.com/amrjalad/AI-Cabin-Condition-Monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/code-dark.svg"><img alt="Cabin monitor code" src="assets/links/code-light.svg" height="36"></picture></a>
+<a href="https://www.youtube.com/shorts/H5C3fHJLsO8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/video-dark.svg"><img alt="Watch the cabin monitor on YouTube" src="assets/links/video-light.svg" height="36"></picture></a>
+</p>
 
-- [Bluetooth Sumo Robot](https://github.com/amrjalad/Bluetooth-Sumo-Robot): a PS4-controlled robot with an ESP32 radio, Arduino motor control and a 3D-printed wedge. Measured 15 m range and about 130 ms from joystick to motor. Team project.
+## More stuff I've built
 
-**Signal processing**
+<a href="https://github.com/amrjalad/Bluetooth-Sumo-Robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/sumo-dark.svg"><img alt="Bluetooth Sumo Robot" src="assets/links/sumo-light.svg" height="36"></picture></a><br>
+A sumo robot you drive with a PS4 controller. Team project.
 
-- [Sound Recognition and Visualization](https://github.com/amrjalad/Sound-Recognition-and-Visualization): a MATLAB app that records audio and shows its spectrum, power density and spectrogram, with an FIR noise filter written from scratch.
+<a href="https://github.com/amrjalad/6V-Lead-Acid-Battery-Charger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/charger-dark.svg"><img alt="6 V Battery Charger" src="assets/links/charger-light.svg" height="36"></picture></a><br>
+From simulation to a real, tested circuit board. Team project.
 
-**Electronics**
+<a href="https://github.com/amrjalad/Sound-Recognition-and-Visualization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/sound-dark.svg"><img alt="Sound Recognition and Visualization" src="assets/links/sound-light.svg" height="36"></picture></a><br>
+Records audio in MATLAB and shows you the frequencies inside it.
 
-- [6 V Lead-Acid Battery Charger](https://github.com/amrjalad/6V-Lead-Acid-Battery-Charger): a discrete series regulator taken from LTspice to a tested PCB, with 0.73% voltage regulation. Team project.
-- [RC High-Pass Filter](https://github.com/amrjalad/RC-High-Pass-Filter): a 15.9 kHz first-order filter, simulated in Multisim and measured on a breadboard. Team project.
+<a href="https://github.com/amrjalad/CPU-Scheduling-Fairness-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/cpu-dark.svg"><img alt="CPU Scheduling Fairness Simulator" src="assets/links/cpu-light.svg" height="36"></picture></a><br>
+Six scheduling algorithms in C. Which one is actually fair?
 
-**Computer systems**
+<a href="https://github.com/amrjalad/Predict-The-2025-F1-World-Champion-Using-Python-Pandas-Seaborn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/f1-dark.svg"><img alt="F1 2025 Champion Predictor" src="assets/links/f1-light.svg" height="36"></picture></a><br>
+Guessing the 2025 champion from early-season results.
 
-- [CPU Scheduling Fairness Simulator](https://github.com/amrjalad/CPU-Scheduling-Fairness-Simulator): six scheduling algorithms in C, compared across four workloads for speed and Jain's fairness index.
+<a href="https://github.com/amrjalad/researchly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/researchly-dark.svg"><img alt="Researchly" src="assets/links/researchly-light.svg" height="36"></picture></a><br>
+A Claude skill for planning research and checking citations.
 
-**Data and tools**
+<a href="https://github.com/amrjalad/RC-High-Pass-Filter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/rc-dark.svg"><img alt="RC High-Pass Filter" src="assets/links/rc-light.svg" height="36"></picture></a><br>
+A small filter, simulated and then measured on a breadboard. Team project.
 
-- [Researchly](https://github.com/amrjalad/researchly): a Claude skill for planning research, reviewing literature and checking citations.
-- [F1 2025 Champion Predictor](https://github.com/amrjalad/Predict-The-2025-F1-World-Champion-Using-Python-Pandas-Seaborn): projects final standings from each driver's early-season average.
-- [Student Grade Predictor](https://github.com/amrjalad/Linear-Regression): linear regression on earlier grades, study time, failures and absences.
+<a href="https://github.com/amrjalad/Linear-Regression"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/grades-dark.svg"><img alt="Student Grade Predictor" src="assets/links/grades-light.svg" height="36"></picture></a><br>
+Predicts grades from study time, absences and past results.
+
+## My year on GitHub
+
+<p>
+<a href="https://github.com/amrjalad"><picture>
+  <source media="(max-width: 600px)" srcset="assets/activity/life-mobile.svg">
+  <img alt="A year of GitHub contributions as white squares on black, which then evolve by the rules of the Game of Life." src="assets/activity/life-desktop.svg" width="100%">
+</picture></a>
+</p>
 
 ## Leadership
 
 <p>
-<picture>
+<a href="#leadership"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/leadership/timeline-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/leadership/timeline-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/leadership/timeline-desktop-dark.svg">
   <img alt="Timeline of leadership roles from December 2023 to today. The same roles and dates are listed below." src="assets/leadership/timeline-desktop-light.svg" width="100%">
-</picture>
+</picture></a>
 </p>
 
-#### Current
-
-**Chair**, IEEE Abu Dhabi University Student Branch<br>
-July 2026 – present. Leading the branch's reactivation, its executive team and its technical events.
+**Chair**, IEEE ADU Student Branch<br>
+Since July 2026. Getting the branch active again.
 
 **Senior Advisor**, Google Developer Groups on Campus, ADU<br>
-September 2026 – present. Previously Co-Lead (July 2025 – September 2026) and AI Lead (October 2024 – August 2025).
+Since September 2026. Before that, Co-Lead from July 2025 and AI Lead from October 2024 to August 2025.
 
 **Under-Secretary-General of Design**, ADU Model United Nations<br>
-July 2025 – present. Leading the conference's visual identity.
+Since July 2025. I run how the conference looks.
 
 **Python Community Lead**, ADU Cybersecurity Club<br>
-December 2023 – present. Running workshops and mentoring members in Python and machine learning.
-
-#### Previous
+Since December 2023. I teach Python and machine learning workshops.
 
 **Marketing Coordinator Lead**, ADU Student Council<br>
-August 2025 – July 2026. Elected by the student body.
+August 2025 to July 2026. Elected by students.
 
-## Recognition
+## Wins
 
-**Competition Winner**, Smart Vacuum Robot<br>
-CEN425 Internet of Things, Abu Dhabi University
+- **Smart Vacuum Robot:** winner, CEN425 IoT course competition
+- **Outstanding Volunteer Award:** ADU Student Council, 2024
 
-**Outstanding Volunteer Award**<br>
-Abu Dhabi University Student Council, 2024
-
-**Certificates**
+<details>
+<summary><b>Certificates</b></summary>
 
 - IBM: Machine Learning with Python
 - Google: MENA Tech Skill Initiative
 - Google Cloud: Responsible AI, Visual Inspection AI, BigQuery Insights, Natural Language API
 - ZainTECH × RIT Data Challenge: participant
 
+</details>
+
 ## Expertise
 
-- **Programming:** Python, C, C++, MATLAB
-- **Machine learning:** TensorFlow, TensorFlow Lite Micro, scikit-learn, OpenCV
-- **Signal processing:** IIR and FIR filter design, FFT and spectral analysis, ECG and audio
-- **Embedded and IoT:** Raspberry Pi, ESP32, Arduino, I²C, UART, Bluetooth
-- **Electronics and CAD:** LTspice, Multisim, EasyEDA, Autodesk Inventor, Fusion
+- **Code:** Python, C, C++, MATLAB
+- **AI:** TensorFlow, TensorFlow Lite Micro, scikit-learn, OpenCV
+- **Signals:** IIR and FIR filters, FFT, ECG, audio
+- **Hardware:** Raspberry Pi, ESP32, Arduino, I²C, UART, Bluetooth
+- **Design:** LTspice, Multisim, EasyEDA, Autodesk Inventor, Fusion
 - **Data:** NumPy, Pandas, Seaborn, BigQuery
-- **Development:** Git, Linux, Google Cloud, Tkinter
+- **Other:** Git, Linux, Google Cloud, Tkinter
 
-## Contact
+## Say hi
 
-The best way to reach me is LinkedIn.
+LinkedIn is the best way to reach me.
 
-- **LinkedIn:** [amrjallad](https://www.linkedin.com/in/amrjallad/)
-- **YouTube:** [Engineer Amr](https://www.youtube.com/@amr_kamal_jallad)
-- **ResearchGate:** [GuardBand AI](https://www.researchgate.net/publication/407328286_GuardBand_AI_A_Wearable_Edge-Computing_System_for_Real-Time_Fall_Detection_and_Behavioral_Anomaly_Monitoring_in_Elderly_Patients)&nbsp;&nbsp;·&nbsp; [Neuroadaptive Interfaces](https://www.researchgate.net/publication/407325981_AI-Powered_Neuroadaptive_Interfaces_Using_Wearable_EEG-Based_Brain-Computer_Interfaces_for_Structural_UI_Adaptation)
-- **GitHub:** [amrjalad](https://github.com/amrjalad)
+<p>
+<a href="https://www.linkedin.com/in/amrjallad/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img alt="LinkedIn" src="assets/links/linkedin-light.svg" height="40"></picture></a>
+<a href="https://www.youtube.com/@amr_kamal_jallad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/youtube-dark.svg"><img alt="YouTube" src="assets/links/youtube-light.svg" height="40"></picture></a>
+</p>
